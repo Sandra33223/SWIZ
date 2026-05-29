@@ -1,0 +1,11 @@
+numpy==2.4.4
+opencv-python==4.13.0.92
+python-dotenv>=1.0.0
+pytest==9.0.3
+scipy>=1.11
+
+# Backend FastAPI
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.9
+Pillow>=10.0.0
